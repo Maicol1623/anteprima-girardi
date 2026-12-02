@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gabriela Girardi, Pilates clinico e osteopatia a Torino</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..600;1,6..72,200..500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ===== Token ===== */
+:root{
+  --pervinca:#E7E3EE; --carta:#F6F4F8; --linea:#CBC2D4;
+  --notte:#2A0A2C; --gelso:#3D0F3F; --divisa:#C03C9C; --lilla:#8E77C2;
+  --ink:#1E1420; --grigio:#5E5462; --rosa:#F3D6EA; --rosa-2:#D7B4CD;
+  --serif:"Newsreader",Georgia,serif; --sans:"Hanken Grotesk",system-ui,sans-serif;
+  --m:clamp(20px,3.9vw,56px); --gap:24px;
+  /* scala 4:3 */
+  --t-13:13px; --t-15:15px; --t-17:17px; --t-22:22px; --t-30:clamp(24px,2.1vw,30px);
+  --t-44:clamp(32px,3.05vw,44px); --t-64:clamp(40px,4.45vw,64px); --t-96:clamp(52px,6.7vw,96px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:var(--t-17)/1.55 var(--sans);color:var(--ink);background:var(--pervinca);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--divisa);outline-offset:4px;border-radius:2px}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:0 var(--m)}
+.serif{font-family:var(--serif);font-weight:300;letter-spacing:-.03em;font-variation-settings:"opsz" 72}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 var(--t-15)/1 var(--sans);padding:15px 22px;border-radius:999px;background:var(--gelso);color:#fff;white-space:nowrap}
+.btn--m{background:var(--divisa)} .btn--w{background:#fff;color:var(--notte)}
+.btn--o{background:none;color:inherit;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn svg{width:17px;height:17px}
+.link{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px}
+.link:hover{background-size:0 1px;background-position:100% 100%;transition:background-size .35s}
+
+/* finestra: lettera piena di foto */
+.win{display:block;color:transparent;-webkit-background-clip:text;background-clip:text;background-size:cover;background-position:center;font-family:var(--serif);font-weight:500;letter-spacing:-.04em;font-variation-settings:"opsz" 72;line-height:1.02}
+
+/* sezione: titolo nel margine sinistro, contenuto a destra */
+.sec{padding-top:clamp(88px,10vw,150px);padding-bottom:clamp(88px,10vw,150px)}
+.sec__head{grid-column:1 / span 3}
+.sec__head h2{font:italic 300 var(--t-30)/1.1 var(--serif);letter-spacing:-.01em;color:var(--gelso)}
+.sec__head p{font-size:var(--t-15);color:var(--grigio);margin-top:10px;max-width:24ch}
+.sec__body{grid-column:4 / span 9}
+
+/* ===== Barra ===== */
+.bar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);align-items:center;padding:22px var(--m);font-size:var(--t-15);position:relative;z-index:3}
+.bar__brand{grid-column:1 / span 3;font:400 var(--t-22)/1.05 var(--serif);letter-spacing:-.01em}
+.bar__brand small{display:block;font:var(--t-13)/1.3 var(--sans);color:var(--grigio);letter-spacing:0;margin-top:3px}
+.bar__nav{grid-column:4 / span 6;display:flex;gap:28px}
+.bar__nav a{color:#3E3441}.bar__nav a:hover{color:var(--divisa)}
+.bar__cta{grid-column:10 / span 3;justify-self:end;display:flex;align-items:center;gap:18px}
+.bar__open{font-size:var(--t-13);color:var(--grigio);text-align:right;line-height:1.35}
+
+/* ===== Hero ===== */
+.hero{min-height:calc(100svh - 84px);display:flex;flex-direction:column}
+.hero__top{align-items:end;padding-top:clamp(24px,4vh,56px)}
+.hero h1{grid-column:1 / span 9;font:300 var(--t-96)/.95 var(--serif);letter-spacing:-.04em;color:var(--gelso);font-variation-settings:"opsz" 72}
+.hero h1 span{display:block;padding-left:1.6em;font-style:italic}
+.hero__intro{grid-column:10 / span 3;font-size:var(--t-15);color:#4B3F4F;padding-bottom:10px}
+.porte{margin-top:auto;align-items:end;padding-top:24px}
+.porta{display:flex;align-items:flex-end;gap:6px;color:var(--gelso)}
+.porta--p{grid-column:1 / span 6}.porta--o{grid-column:7 / span 6}
+.porta .win{font-size:min(60vh,31vw);margin-bottom:-.1em}
+.porta__resto{padding-bottom:4.2vh;min-width:0}
+.porta__resto b{display:block;font:300 var(--t-64)/.92 var(--serif);letter-spacing:-.035em}
+.porta__resto small{display:block;font-size:var(--t-15);color:var(--grigio);margin-top:14px;max-width:24ch;line-height:1.45}
+.porta:hover b{color:var(--divisa)}
+.hero__base{border-top:1px solid var(--linea);margin:0 var(--m);padding:18px 0 22px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);font-size:var(--t-13);color:var(--grigio)}
+.hero__base span:nth-child(1){grid-column:1 / span 3}.hero__base span:nth-child(2){grid-column:4 / span 3}.hero__base span:nth-child(3){grid-column:7 / span 3}.hero__base span:nth-child(4){grid-column:10 / span 3;text-align:right}
+
+/* ===== Manifesto ===== */
+.mani{background:var(--notte);color:var(--rosa);position:relative;overflow:hidden}
+.mani .sec__head h2{color:var(--rosa)}
+.mani .sec__head p{color:var(--rosa-2)}
+.mani__txt{font:300 var(--t-44)/1.16 var(--serif);letter-spacing:-.022em;color:#fff;max-width:26ch;position:relative;z-index:1}
+.mani__txt em{color:var(--rosa);font-style:italic}
+.mani{padding-bottom:clamp(150px,16vw,240px)}.mani__curve{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(110px,13vw,190px);pointer-events:none}
+.mani__foot{grid-column:4 / span 9;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:clamp(56px,7vw,110px);position:relative;z-index:1}
+.mani__foot p{font-size:var(--t-15);color:var(--rosa-2);border-top:1px solid rgba(243,214,234,.22);padding-top:14px}
+.mani__foot b{display:block;font:400 var(--t-22)/1.2 var(--serif);color:#fff;margin-bottom:6px}
+
+/* ===== Due strade ===== */
+.strade{display:grid;grid-template-columns:1fr 1fr}
+.strada{position:relative;min-height:min(92vh,880px);padding:var(--m);display:flex;flex-direction:column;color:#fff;overflow:hidden}
+.strada>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.strada::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,10,44,0) 30%,rgba(42,10,44,.78) 100%);z-index:1}
+.strada>*:not(img){position:relative;z-index:2}
+.strada__per{font:italic 300 var(--t-22)/1.2 var(--serif)}
+.strada h2{margin-top:auto;font:300 clamp(56px,7.4vw,108px)/.86 var(--serif);letter-spacing:-.045em;font-variation-settings:"opsz" 72}
+.strada h2 i{display:block;font-weight:300}
+.strada__p{max-width:40ch;margin-top:22px;color:#F3E6EF}
+.strada ul{list-style:none;margin:22px 0 28px;max-width:440px}
+.strada li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid rgba(255,255,255,.28);font-size:var(--t-15)}
+.strada li em{font-style:normal;opacity:.75}
+
+/* ===== Come si inizia ===== */
+.passi{grid-column:4 / span 9;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);list-style:none;counter-reset:p}
+.passo{border-top:1.5px solid var(--gelso);padding-top:18px}
+.passo::before{counter-increment:p;content:counter(p);display:block;font:200 clamp(72px,7.5vw,120px)/.8 var(--serif);letter-spacing:-.05em;color:var(--gelso);margin-bottom:28px;font-variation-settings:"opsz" 72}
+.passo h3{font:400 var(--t-30)/1.1 var(--serif);letter-spacing:-.02em;color:var(--gelso);margin-bottom:10px}
+.passo p{font-size:var(--t-15);color:#4B3F4F;max-width:30ch}
+
+/* ===== Chi sono ===== */
+.chi{background:var(--carta);align-items:start}
+.chi__g{grid-column:1 / span 5;font-size:min(78vh,38vw);font-weight:600;line-height:1.04;margin-top:-.08em}
+.chi__txt{grid-column:7 / span 6}
+.chi__txt h2{font:300 var(--t-64)/1 var(--serif);letter-spacing:-.035em;color:var(--gelso);margin-bottom:28px}
+.chi__txt>p{font:400 21px/1.6 var(--serif);color:#3E3441;max-width:40ch}
+.tappe{list-style:none;margin-top:44px;border-bottom:1px solid var(--linea)}
+.tappe li{display:grid;grid-template-columns:7.5em 1fr;gap:var(--gap);padding:14px 0;border-top:1px solid var(--linea);font-size:var(--t-15)}
+.tappe li b{font:italic 400 var(--t-22)/1.1 var(--serif);color:var(--divisa)}
+
+/* ===== Il centro ===== */
+.centro__tab{width:100%;border-collapse:collapse}
+.centro__tab th,.centro__tab td{text-align:left;vertical-align:baseline;padding:20px 0;border-top:1px solid var(--linea)}
+.centro__tab tr:last-child td,.centro__tab tr:last-child th{border-bottom:1px solid var(--linea)}
+.centro__tab th{font:300 var(--t-44)/1 var(--serif);letter-spacing:-.03em;color:var(--gelso);width:42%}
+.centro__tab td.n{font:italic 300 var(--t-30)/1 var(--serif);color:var(--divisa);width:16%;font-variant-numeric:lining-nums}
+.centro__tab td{font-size:var(--t-15);color:#4B3F4F}
+
+/* ===== Orari ===== */
+.orari{background:var(--carta)}
+.ore{display:grid;grid-template-columns:8em 1fr;row-gap:12px;align-items:center;font-size:var(--t-15)}
+.ore__bar{position:relative;height:34px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/15 - 1px),var(--linea) calc(100%/15 - 1px) calc(100%/15))}
+.ore__bar i{position:absolute;top:0;bottom:0;border-radius:17px;background:var(--gelso);color:#fff;font:500 var(--t-13)/34px var(--sans);font-style:normal;text-align:right;padding:0 14px;font-variant-numeric:tabular-nums}
+.ore__bar--chiuso::after{content:"chiuso";position:absolute;left:0;top:0;line-height:34px;font-size:var(--t-13);color:var(--grigio);padding-left:14px}
+.ore__scala{grid-column:2;display:flex;justify-content:space-between;font-size:12px;color:var(--grigio)}
+.ore__note{grid-column:4 / span 9;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);margin-top:56px}
+.ore__note div{border-top:1.5px solid var(--gelso);padding-top:16px;font-size:var(--t-15);color:#4B3F4F}
+.ore__note b{display:block;font:400 var(--t-22)/1.25 var(--serif);color:var(--gelso);margin-bottom:6px}
+
+/* ===== Fine ===== */
+.fine{background:var(--notte);color:var(--rosa-2);padding-top:clamp(80px,9vw,130px)}
+.fine__cta{grid-column:1 / span 8;font:300 var(--t-96)/.95 var(--serif);letter-spacing:-.04em;color:#fff}
+.fine__cta i{color:var(--rosa)}
+.fine__az{grid-column:10 / span 3;align-self:end;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.fine__az a.t{font-size:var(--t-17);color:#fff}
+.crocetta{font-size:23.5vw;font-weight:600;text-align:center;margin-top:clamp(56px,7vw,100px);line-height:1;letter-spacing:-.05em}
+.fine__base{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap);padding:22px var(--m) 28px;font-size:var(--t-13);border-top:1px solid rgba(243,214,234,.18)}
+.fine__base span:nth-child(1){grid-column:1 / span 4}.fine__base span:nth-child(2){grid-column:5 / span 4}.fine__base span:nth-child(3){grid-column:9 / span 4;text-align:right}
+
+/* ===== Un solo momento di movimento ===== */
+@media (prefers-reduced-motion:no-preference){
+  .porta .win{animation:apri 1.6s cubic-bezier(.2,.7,.1,1) both}
+  .porta--o .win{animation-delay:.15s}
+  @keyframes apri{from{background-size:160%;opacity:.0}to{background-size:cover;opacity:1}}
+}
+
+/* ===== Tablet e telefono ===== */
+@media (max-width:980px){
+  .bar__nav{display:none}.bar__brand{grid-column:1 / span 8}.bar__cta{grid-column:9 / span 4}.bar__open{display:none}
+  .hero h1{grid-column:1 / -1}.hero__intro{grid-column:1 / span 8;margin-top:20px}
+  .sec__head{grid-column:1 / -1;margin-bottom:36px}.sec__body,.passi,.mani__foot,.ore__note{grid-column:1 / -1}
+  .chi__g{grid-column:1 / span 6}.chi__txt{grid-column:1 / -1;margin-top:24px}
+}
+@media (max-width:640px){
+  :root{--gap:16px}
+  .bar{padding:16px var(--m)}.bar__brand small{display:none}.btn{padding:12px 16px;font-size:14px}
+  .hero{min-height:auto}
+  .hero h1 span{padding-left:.7em}
+  .porte{padding-top:44px;row-gap:28px}
+  .porta--p,.porta--o{grid-column:1 / -1}
+  .porta .win{font-size:62vw}
+  .porta__resto b{font-size:38px}
+  .porta__resto{padding-bottom:3vw}
+  .hero__base{grid-template-columns:1fr 1fr;row-gap:6px}
+  .hero__base span:nth-child(n){grid-column:auto;text-align:left}
+  .mani__txt{font-size:30px}
+  .mani__foot,.passi,.ore__note{grid-template-columns:1fr;row-gap:28px}
+  
+  .strade{grid-template-columns:1fr}.strada{min-height:640px}
+  .chi__g{grid-column:1 / span 9;font-size:86vw}
+  .centro__tab th{font-size:28px;width:auto}.centro__tab td.n{font-size:22px;width:auto;padding-left:12px}
+  .centro__tab tr{display:grid;grid-template-columns:1fr auto}.centro__tab td:last-child{grid-column:1 / -1;border-top:0;padding-top:0}
+  .ore{grid-template-columns:5.6em 1fr;font-size:13.5px}
+  .fine__cta{grid-column:1 / -1;font-size:46px}.fine__az{grid-column:1 / -1;margin-top:32px}
+  .fine__base{grid-template-columns:1fr;row-gap:4px}.fine__base span:nth-child(n){grid-column:auto;text-align:left}
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar__brand" href="#">Gabriela Girardi<small>Pilates clinico e osteopatia</small></a>
+  <nav class="bar__nav" aria-label="Principale">
+    <a href="#strade">Pilates</a><a href="#strade">Osteopatia</a><a href="#chi">Chi sono</a><a href="#centro">Il centro</a><a href="#orari">Orari</a>
+  </nav>
+  <div class="bar__cta">
+    <span class="bar__open">Aperto dal lunedì<br>al sabato</span>
+    <a class="btn btn--m" href="https://wa.me/393333101446"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" aria-label="Benvenuto">
+  <div class="grid hero__top">
+    <h1>Ti aiuto a essere <span>la migliore versione di te.</span></h1>
+    <p class="hero__intro">Uno studio in Crocetta dove allenarsi con il Pilates clinico e farsi seguire da un'osteopata dello sport, nello stesso posto.</p>
+  </div>
+  <div class="grid porte">
+    <a class="porta porta--p" href="#strade">
+      <span class="win" style="background-image:url(foto/04-win.jpg);background-position:40% 30%" aria-hidden="true">P</span>
+      <span class="porta__resto"><b>ilates<br>clinico</b><small>Individuale e di gruppo, su Reformer, Cadillac e Chair.</small></span>
+    </a>
+    <a class="porta porta--o" href="#strade">
+      <span class="win" style="background-image:url(foto/06-win.jpg)" aria-hidden="true">O</span>
+      <span class="porta__resto"><b>steopatia<br>dello sport</b><small>Prima visita su appuntamento, per capire da dove nasce il fastidio.</small></span>
+    </a>
+  </div>
+  <div class="hero__base"><span>Via Condove 19/A, Torino</span><span>Clinical Pilates dal 2004</span><span>Osteopatia dal 2012</span><span>333 310 1446</span></div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="mani sec grid" aria-labelledby="mani-t">
+  <div class="sec__head"><h2 id="mani-t">Lo studio</h2><p>Crocetta, Torino</p></div>
+  <div class="sec__body">
+    <p class="mani__txt">Allenarsi e farsi trattare nello stesso posto, <em>da persone che si parlano.</em> Qui il Pilates e l'osteopatia lavorano sulla stessa persona, con la stessa attenzione.</p>
+  </div>
+  <div class="mani__foot">
+    <p><b>Prima si capisce</b>Ogni percorso parte da come ti muovi e da cosa senti oggi.</p>
+    <p><b>Su misura</b>Lezioni individuali o in piccoli gruppi, con gli attrezzi o a corpo libero.</p>
+    <p><b>Una squadra</b>Professionisti diversi nello stesso centro, che si confrontano tra loro.</p>
+  </div>
+  <svg class="mani__curve" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path id="cv" d="M -20 360 C 260 360, 420 60, 700 50 S 1080 300, 1200 200 S 1360 40, 1480 80" fill="none" stroke="#C03C9C" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+  </svg>
+</section>
+
+<!-- DUE STRADE -->
+<section class="strade" id="strade" aria-label="Pilates e osteopatia">
+  <article class="strada">
+    <img src="foto/04-duo.jpg" alt="Esercizio sulla Chair nella sala Pilates">
+    <p class="strada__per">Se vuoi muoverti meglio</p>
+    <h2>Pilates <i>clinico</i></h2>
+    <p class="strada__p">Si parte da come ti muovi oggi. Poi si costruisce un percorso su misura, in sala con gli attrezzi o in un piccolo gruppo.</p>
+    <ul><li>Lezioni individuali <em>su appuntamento</em></li><li>Lezioni di gruppo <em>calendario settimanale</em></li><li>Wall Yoga <em>sala posturale</em></li></ul>
+    <div><a class="btn btn--w" href="#orari">Prenota una lezione di prova</a></div>
+  </article>
+  <article class="strada">
+    <img src="foto/06-duo.jpg" alt="Trattamento osteopatico">
+    <p class="strada__per">Se hai un dolore da capire</p>
+    <h2>Osteopatia <i>dello sport</i></h2>
+    <p class="strada__p">La prima visita serve a capire da dove nasce il fastidio e se l'osteopatia è la strada giusta. Se serve un altro specialista, te lo dico.</p>
+    <ul><li>Prima visita e valutazione <em>su appuntamento</em></li><li>Massoterapia <em>su appuntamento</em></li></ul>
+    <div><a class="btn btn--o" href="#orari">Chiedi un appuntamento</a></div>
+  </article>
+</section>
+
+<!-- COME SI INIZIA -->
+<section class="sec grid" aria-labelledby="ini-t">
+  <div class="sec__head"><h2 id="ini-t">Come si inizia</h2><p>Non serve sapere da dove partire.</p></div>
+  <ol class="passi">
+    <li class="passo"><h3>Mi scrivi</h3><p>Su WhatsApp o al telefono. Mi racconti cosa cerchi, anche in due righe.</p></li>
+    <li class="passo"><h3>Ci conosciamo</h3><p>Con una lezione di prova per il Pilates, o con una prima visita se hai un dolore.</p></li>
+    <li class="passo"><h3>Il tuo percorso</h3><p>Decidiamo insieme che tipo di lezioni o trattamenti fare, e ogni quanto.</p></li>
+  </ol>
+</section>
+
+<!-- CHI SONO -->
+<section class="chi sec grid" id="chi" aria-labelledby="chi-t">
+  <span class="win chi__g" style="background-image:url(foto/05-win.jpg);background-position:50% 20%;background-size:115%" aria-hidden="true">G</span>
+  <div class="chi__txt">
+    <h2 id="chi-t">Ballerina, poi insegnante, poi osteopata.</h2>
+    <p>Sono Gabriela, sono argentina e vivo a Torino dagli anni '90. Il movimento è il mio lavoro da sempre: prima sul palco, poi in sala, oggi anche con le mani.</p>
+    <ol class="tappe">
+      <li><b>Buenos Aires</b><span>Ballerina professionista</span></li>
+      <li><b>Torino</b><span>Diploma SUISM (ex ISEF)</span></li>
+      <li><b>2004</b><span>Formazione in Clinical Pilates e apertura dello studio</span></li>
+      <li><b>2012</b><span>Inizio gli studi di osteopatia, con specializzazione nello sport</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- IL CENTRO -->
+<section class="sec grid" id="centro" aria-labelledby="cen-t">
+  <div class="sec__head"><h2 id="cen-t">Il centro</h2><p>Via Condove 19/A, zona Crocetta.</p></div>
+  <div class="sec__body">
+    <table class="centro__tab">
+      <tr><th scope="row">Sala Pilates</th><td class="n">40 mq</td><td>Reformer, Cadillac, Chair, Springboard</td></tr>
+      <tr><th scope="row">Sala posturale</th><td class="n">60 mq</td><td>Lezioni di gruppo e Wall Yoga</td></tr>
+      <tr><th scope="row">Studi</th><td class="n">5</td><td>Osteopatia, fisioterapia, massoterapia, nutrizione, psicologia, riflessologia plantare</td></tr>
+      <tr><th scope="row">Spogliatoi</th><td class="n">2</td><td>Con docce</td></tr>
+      <tr><th scope="row">Reception</th><td class="n"></td><td>Con angolo break</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ORARI -->
+<section class="orari sec grid" id="orari" aria-labelledby="ora-t">
+  <div class="sec__head"><h2 id="ora-t">Quando ci trovi</h2><p>Osteopatia, massoterapia e lezioni individuali su appuntamento.</p></div>
+  <div class="sec__body">
+    <div class="ore" role="table" aria-label="Orari di apertura">
+      <span>Lunedì</span><div class="ore__bar"><i style="left:6.67%;right:6.67%">8 – 21</i></div>
+      <span>Martedì</span><div class="ore__bar"><i style="left:6.67%;right:10%">8 – 20:30</i></div>
+      <span>Mercoledì</span><div class="ore__bar"><i style="left:6.67%;right:13.33%">8 – 20</i></div>
+      <span>Giovedì</span><div class="ore__bar"><i style="left:6.67%;right:10%">8 – 20:30</i></div>
+      <span>Venerdì</span><div class="ore__bar"><i style="left:6.67%;right:13.33%">8 – 20</i></div>
+      <span>Sabato</span><div class="ore__bar"><i style="left:6.67%;right:60%">8 – 13</i></div>
+      <span>Domenica</span><div class="ore__bar ore__bar--chiuso"></div>
+      <div class="ore__scala"><span>7</span><span>10</span><span>13</span><span>16</span><span>19</span><span>22</span></div>
+    </div>
+  </div>
+  <div class="ore__note">
+    <div><b>Via Condove 19/A</b>10129 Torino, zona Crocetta</div>
+    <div><b>333 310 1446</b>Telefono e WhatsApp</div>
+    <div><b>Email</b>gabyosteopatiadellosport@gmail.com</div>
+  </div>
+</section>
+</main>
+
+<!-- FINE -->
+<footer class="fine">
+  <div class="grid">
+    <p class="fine__cta">Non sai da dove partire? <i>Scrivimi.</i></p>
+    <div class="fine__az"><a class="btn btn--m" href="https://wa.me/393333101446">Scrivimi su WhatsApp</a><a class="t link" href="tel:+393333101446">333 310 1446</a></div>
+  </div>
+  <span class="win crocetta" style="background-image:url(foto/03-win.jpg);background-position:50% 60%" aria-hidden="true">Crocetta</span>
+  <div class="fine__base"><span>Gabriela Sandra Girardi, D.O.</span><span>Via Condove 19/A, 10129 Torino</span><span>Instagram e Facebook: gabygirardipilates</span></div>
+</footer>
+</body>
+</html>
